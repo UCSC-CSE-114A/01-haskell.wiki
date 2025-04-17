@@ -133,7 +133,7 @@ ghci> digitsOfInt 3124
 ghci> digitsOfInt 352663
 [3, 5, 2, 6, 6, 3]
 
-ghci> digitsOfInt -42
+ghci> digitsOfInt (-42)
 []
 ```
 
