@@ -154,7 +154,7 @@ With this hint, it should be straightforward to write a recursive function that 
 
 ## Problem 4: Digits of a list of integers (5 points)
 
-Implement a function `digitsOfInt :: [Integer] -> [Integer]` that takes a list of `Integer`s `xs` and returns a list containing all of the digits for every number in `xs`, in the same order they appeared in `xs`, skipping over any negative numbers in the original list.  For example:
+Implement a function `digitsOfInts :: [Integer] -> [Integer]` that takes a list of `Integer`s `xs` and returns a list containing all of the digits for every number in `xs`, in the same order they appeared in `xs`, skipping over any negative numbers in the original list.  For example:
 
 ```haskell
 ghci> digitsOfInts [3124, 52, -42, 8]
